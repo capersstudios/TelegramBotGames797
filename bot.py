@@ -17,7 +17,7 @@ load_dotenv()
 TOKEN = os.getenv("BOT_TOKEN")
 
 # Specific username allowed to start the game
-ALLOWED_USERNAME = "sucdirman"
+ALLOWED_USERNAME = "iblameyan"
 
 def escape_md(text):
     special_chars = ['_', '*', '[', ']', '(', ')', '~', '`', '>', '#', '+', '-', '=', '|', '{', '}', '.', '!']
